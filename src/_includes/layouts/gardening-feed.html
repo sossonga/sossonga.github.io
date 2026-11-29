@@ -6,34 +6,22 @@
 {% block content %}
 <article>
   <header class="garden-intro">
-
-    <h1>The Garden Notebook</h1>
-
-    <p>
-      Growing, observing, designing, and learning
-      from the land.
-    </p>
-
-    <img src="/images/garden/garden-overview.jpg"
-         alt="Overview of the garden">
-
+    <h1>{{ header }}</h1>
+    <p>{{ description }}</p>
+    <img src="{{ image }}" alt="{{ imageAltText }}">
   </header>
-
 
   <section class="garden-section">
     {% include "partials/garden-spaces.html" %}
   </section>
 
-
   <section class="garden-section garden-projects">
     {% include "partials/garden-projects.html" %}
   </section>
 
-
   <!-- <section class="garden-section plant-journal">
     {% include "partials/plant-journal.html" %}
   </section> -->
-
 
   <section class="garden-section garden-posts">
     {% include "partials/garden-journal.html" %}

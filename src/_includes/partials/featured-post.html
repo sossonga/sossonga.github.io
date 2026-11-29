@@ -1,34 +1,19 @@
 <div class="featured-post">
-    <h2>Latest from the Journal</h2>
-	{% set latestPost = collections.gardeningPosts[0] %}
-	
-    {% if latestPost %}
+  {% set latestPost = collections.gardeningPosts[0] %}
+  <h2>Latest from the Journal</h2>
 
-      <article class="post-preview">
+  {% if latestPost %}
 
-        <h3>
-          <a href="{{ latestPost.url }}">
-            {{ latestPost.data.title }}
-          </a>
-        </h3>
+  <article class="post-preview">
+    <h3>
+      <a href="{{ latestPost.url }}">{{ latestPost.data.title }}</a>
+    </h3>
+    <p class="post-excerpt">{{ latestPost.data.description }}</p>
+    <div class="section-buttons">
+      <a class="button" href="{{ latestPost.url }}">Read Latest Entry</a>
+      <a class="button button-secondary" href="/posts/">See All Entries</a>
+    </div>
+  </article>
 
-        <div class="post-excerpt">
-          {{ latestPost.data.description }}
-        </div>
-
-        <div class="section-buttons">
-          <a class="button"
-             href="{{ latestPost.url }}">
-            Read Latest Entry
-          </a>
-
-          <a class="button button-secondary"
-             href="/posts/">
-            See All Entries
-          </a>
-        </div>
-
-      </article>
-
-    {% endif %}
+{% endif %}
 </div>

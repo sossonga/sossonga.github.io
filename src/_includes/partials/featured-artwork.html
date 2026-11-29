@@ -1,26 +1,16 @@
-<h2>Latest Artwork</h2>
+<div class="featured-artwork">
+    {% set latestArtwork = collections.artwork[0] %}
+    <h2>Latest Artwork</h2>
 
-{% set latestArtwork = collections.artwork | reverse | first %}
+    {% if latestArtwork %}
 
-{% if latestArtwork %}
     <article class="artwork-preview">
-
-    <a href="{{ latestArtwork.data.image }}">
-        <img
-        src="{{ latestArtwork.data.hero.image }}"
-        alt="{{ latestArtwork.data.hero.imageAlt }}"
-        loading="lazy"/>
-    </a>
-
-    <h3>{{ latestArtwork.data.title }}</h3>
-
-    <div class="section-buttons">
-        <a class="button"
-            href="/artwork/">
-        See All Artwork
-        </a>
-    </div>
-
+        <img src="{{ latestArtwork.data.hero.image }}" alt="{{ latestArtwork.data.hero.imageAlt }}" loading="lazy"/>
+        <h3>{{ latestArtwork.data.title }}</h3>
+        <div class="section-buttons">
+            <a class="button" href="/artwork/">See All Artwork</a>
+        </div>
     </article>
 
-{% endif %}
+    {% endif %}
+</div>

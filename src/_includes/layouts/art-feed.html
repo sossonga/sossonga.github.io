@@ -5,38 +5,26 @@
 
 {% block content %}
 <article>
-	{% include "partials/page-header.html" %}
-
   <header class="artwork-intro">
-    <p>
-      A collection of botanical illustrations, textile experiments,
-      digital creations, and things made by hand.
-    </p>
+    <h1>{{ header }}</h1>
+    <p>{{ description }}</p>
+  </header>
 
-  <section class="artwork-gallery"
-           aria-label="Artwork collection">
+  <section class="artwork-gallery" aria-label="Artwork collection">
 
-    {% for item in collections.artwork | reverse %}
+  {% for item in collections.artwork | reverse %}
 
-      <article class="artwork-card">
-		<img src="{{ item.data.hero.image }}"
-               alt="{{ item.data.hero.imageAlt }}"
-               loading="lazy">
+  <article class="artwork-card">
+    <img src="{{ item.data.hero.image }}" alt="{{ item.data.hero.imageAlt }}" loading="lazy">
+    <div class="artwork-caption">
+      <h2>{{ item.data.title }}</h2>
+      <p class="artwork-date">
+        {{ item.date.toLocaleString(undefined, { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' }) }}
+      </p>
+    </div>
+  </article>
 
-        <div class="artwork-caption">
-
-			<h2>
-				{{ item.data.title }}
-			</h2>
-			<p class="artwork-date">
-				{{ item.date.toLocaleString(undefined, { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' }) }}
-			</p>
-
-        </div>
-
-      </article>
-
-    {% endfor %}
+  {% endfor %}
   </section>
 </article>
 {% endblock %}
