@@ -17,14 +17,17 @@ These are all the websites I tried for finding plants that would work in my soil
 - [Proven Winners Plant Search](https://www.provenwinners.com/plants/search)
 
 ## The Research
-The very first thing I did is determine my zone with the [USDA Plant Hardiness Zone Map](https://planthardiness.ars.usda.gov/). This step is essential, this tidbit of information is how you know whether a plant is compatible with your climate. All plant finding websites will list the zone(s) the plant can live in. MY specific zone is **7b**. I then checked my soil texture with the [Feel Method](https://content.ces.ncsu.edu/extension-gardener-handbook/1-soils-and-plant-nutrients#section_heading_7238) from the Extension Gardener handbook, and the acidi
+The very first thing I did is determine my zone with the [USDA Plant Hardiness Zone Map](https://planthardiness.ars.usda.gov/). This step is essential, this tidbit of information is how you know whether a plant is compatible with your climate. All plant finding websites will list the zone(s) the plant can live in. MY specific zone is **7b**. I then checked my soil texture with the [Feel Method](https://content.ces.ncsu.edu/extension-gardener-handbook/1-soils-and-plant-nutrients#section_heading_7238) from the Extension Gardener handbook, and the acidity with a vinegar and baking soda test. My acidity tests indicated the soil was neutral, so I assume I just did it wrong, because this region tends toward acidic soil.
+
 The Perfect Plant Course was the first resource I went to, and I used the site survey and perfect plant checklist from the course. I found these very helpful as I had to gather all the information about the hammock corner to fill these out, giving me the parameters for my plant searches. It's best to choose plants that are compatible with the site, rather than changing the site to make it compatible for the plants. This is how to reduce the amount of maintenance you need to do, and my overarching goal is to have a low maintenance garden.
 
 First up is the site survey.
 
 ## Site Survey
-TODO
+At it's core, a site survey is simply observing the area. Is the soil clay, sand, or loam? Sunny or shady? What about in winter? How close is it to a water source? Does it flood when it rains? These are all important questions to determine the conditions of the site, which then determine what plants can live there. The hammock area is just on the line between part shade and full shade. It get's some morning sun, but it's filtered through the trees, so to be safe we'll call it full shade. The trees in the hammock spot are all deciduous, so it becomes a full sun spot in the winter. It's about 100 feet away from the hose spigot, which doesn't sound like a lot, until you lug a hose down to the site and then lug it back uphill.
 
+
+TO BE CONTINUED
 
 ## Coming Up
 Next up we'll cover the final steps in the checklist:
