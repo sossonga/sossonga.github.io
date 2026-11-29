@@ -7,16 +7,36 @@
 <article>
 	{% include "partials/page-header.html" %}
 
-	<div class="art-container">
-		{% for item in collections.artwork %}
-		<div class="art-item">
-			<img src="{{ item.data.hero.image }}" alt="{{ item.data.hero.imageAlt }}" loading="lazy"
-			/>
-			<p>{{ item.data.title }}</p>
-			<p>[{{ item.date.toLocaleString(undefined, { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' }) }}]</p>
-			<br />
-		</div>
-		{% endfor %}
-	</div>
+  <header class="artwork-intro">
+    <p>
+      A collection of botanical illustrations, textile experiments,
+      digital creations, and things made by hand.
+    </p>
+
+  <section class="artwork-gallery"
+           aria-label="Artwork collection">
+
+    {% for item in collections.artwork | reverse %}
+
+      <article class="artwork-card">
+		<img src="{{ item.data.hero.image }}"
+               alt="{{ item.data.hero.imageAlt }}"
+               loading="lazy">
+
+        <div class="artwork-caption">
+
+			<h2>
+				{{ item.data.title }}
+			</h2>
+			<p class="artwork-date">
+				{{ item.date.toLocaleString(undefined, { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' }) }}
+			</p>
+
+        </div>
+
+      </article>
+
+    {% endfor %}
+  </section>
 </article>
 {% endblock %}

@@ -125,7 +125,6 @@ if (carousel) {
       startAutoplay();
     }
   });
-
   // Initialize
   showSlide(0);
   updatePauseButton();

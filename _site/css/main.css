@@ -345,3 +345,153 @@ h3 {
     transition: none;
   }
 }
+
+/* Artwork page */
+
+.artwork-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+
+/* Introduction */
+
+.artwork-intro {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 800px;
+  text-align: center;
+  gap: 1rem;
+}
+
+.artwork-intro h1 {
+  font-size: 4rem;
+  color: #315C46;
+  margin: 0;
+}
+
+.artwork-intro p {
+  color: #282D28;
+  line-height: 1.8;
+}
+
+
+/* Gallery */
+
+.artwork-gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2.5rem;
+  width: 100%;
+}
+
+
+/* Artwork cards */
+
+.artwork-card {
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 300px;
+  max-width: 380px;
+  min-width: 0;
+  gap: 1rem;
+}
+
+
+/* Artwork images */
+
+.artwork-image-link {
+  display: block;
+  background-color: #FFFFFF;
+  border: 1px solid #E4EDCF;
+  border-radius: 1rem;
+  padding: 0.75rem;
+  overflow: hidden;
+}
+
+.artwork-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 0.5rem;
+  transition: transform 0.4s ease;
+}
+
+.artwork-image-link:hover img {
+  transform: scale(1.03);
+}
+
+
+/* Captions */
+
+.artwork-caption {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 0.25rem;
+}
+
+.artwork-caption h2 {
+  font-size: 2rem;
+  color: #315C46;
+  margin: 0;
+}
+
+.artwork-caption h2 a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.artwork-caption h2 a:hover {
+  text-decoration: underline;
+}
+
+.artwork-medium,
+.artwork-date {
+  color: #477C61;
+  margin: 0;
+}
+
+
+/* Mobile */
+
+@media (max-width: 600px) {
+  .artwork-page {
+    padding: 1rem;
+    gap: 2rem;
+  }
+
+  .artwork-intro h1 {
+    font-size: 3rem;
+  }
+
+  .artwork-gallery {
+    gap: 2rem;
+  }
+
+  .artwork-card {
+    flex-basis: 100%;
+    max-width: 500px;
+  }
+}
+
+
+/* Reduced motion */
+
+@media (prefers-reduced-motion: reduce) {
+  .artwork-card img {
+    transition: none;
+  }
+
+  .artwork-image-link:hover img {
+    transform: none;
+  }
+}
