@@ -14,17 +14,21 @@ export default function (eleventyConfig) {
 		return [...collection.getFilteredByGlob('./src/artwork/*.md')].reverse();
 	});
 
-	// Creates and returns a collection of artwork that is set to be featured
-	eleventyConfig.addCollection('featuredArtwork', (collection) => {
-		return sortByDisplayOrder(collection.getFilteredByGlob('./src/artwork/*.md')).filter(
-			(x) => x.data.featured,
-		);
-	});
-
 	// Returns a collection of blog posts in reverse date order
 	eleventyConfig.addCollection('gardeningPosts', (collection) => {
-		return [...collection.getFilteredByGlob('./src/gardening/*.md')].reverse();
+		return [...collection.getFilteredByGlob('./src/gardening/posts/*.md')].reverse();
 	});
+
+	// Returns a collection of garden spaces
+	eleventyConfig.addCollection('gardenSpaces', (collection) => {
+		return [...collection.getFilteredByGlob('./src/gardening/spaces/*.md')];
+	});
+
+	// Returns a collection of garden projects
+	eleventyConfig.addCollection('gardenProjects', (collection) => {
+		return [...collection.getFilteredByGlob('./src/gardening/projects/*.md')];
+	});
+
 
 	// Plugins
 	eleventyConfig.addPlugin(rssPlugin);

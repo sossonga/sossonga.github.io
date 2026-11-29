@@ -1,5 +1,8 @@
 ---
 title: 'Woodland Hammock Hangout #3'
+description: 'This is the third post in a series about converting a shady back corner of the yard into a woodland, focused on researching plants for the space.'
+image: '/images/posts/placeholder-image.jpg'
+imageAltText: 'A spreadsheet showing a few possible plants'
 ---
 This is the third post in a series about converting a shady back corner of the yard into a woodland. We're focused entirely on the process of researching plants for the space.
 
@@ -34,5 +37,3 @@ Next up we'll cover the final steps in the checklist:
 
 5. Get the plants
 6. Put the plants in the spot
-
-[September 14, 2026]

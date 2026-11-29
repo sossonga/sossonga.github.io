@@ -5,18 +5,26 @@
 
 {% block content %}
 <article>
-	{% include "partials/page-header.html" %}
+  <header class="artwork-intro">
+    <h1>{{ header }}</h1>
+    <p>{{ description }}</p>
+  </header>
 
-	<div class="art-container">
-		{% for item in collections.artwork %}
-		<div class="art-item">
-			<img src="{{ item.data.hero.image }}" alt="{{ item.data.hero.imageAlt }}" loading="lazy"
-			/>
-			<p>{{ item.data.title }}</p>
-			<p>[{{ item.date.toLocaleString(undefined, { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' }) }}]</p>
-			<br />
-		</div>
-		{% endfor %}
-	</div>
+  <section class="artwork-gallery" aria-label="Artwork collection">
+
+  {% for item in collections.artwork | reverse %}
+
+  <article class="artwork-card">
+    <img src="{{ item.data.hero.image }}" alt="{{ item.data.hero.imageAlt }}" loading="lazy">
+    <div class="artwork-caption">
+      <h3>{{ item.data.title }}</h3>
+      <p class="artwork-date">
+        {{ item.date.toLocaleString(undefined, { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' }) }}
+      </p>
+    </div>
+  </article>
+
+  {% endfor %}
+  </section>
 </article>
 {% endblock %}

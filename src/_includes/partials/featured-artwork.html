@@ -1,0 +1,16 @@
+<div class="featured-artwork">
+    {% set latestArtwork = collections.artwork[0] %}
+    <h2>Latest Artwork</h2>
+
+    {% if latestArtwork %}
+
+    <article class="artwork-preview">
+        <img src="{{ latestArtwork.data.hero.image }}" alt="{{ latestArtwork.data.hero.imageAlt }}" loading="lazy"/>
+        <h3>{{ latestArtwork.data.title }}</h3>
+        <div class="section-buttons">
+            <a class="button" href="/artwork/">See All Artwork</a>
+        </div>
+    </article>
+
+    {% endif %}
+</div>

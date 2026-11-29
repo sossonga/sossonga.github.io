@@ -1,0 +1,16 @@
+{
+	"items": [
+		{
+			"text": "Home",
+			"url": "/"
+		},
+		{
+			"text": "Gardening",
+			"url": "/gardening/"
+		},
+		{
+			"text": "Artwork",
+			"url": "/artwork/"
+		}
+	]
+}

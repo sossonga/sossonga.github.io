@@ -1,11 +1,31 @@
-/** All elements */
+/** Variables */
+:root {
+  --forest: #315C46;
+  --leaf: #477C61;
+  --teal: #75BFA9;
+  --spring: #A9D98B;
+  --pale-botanical: #E4EDCF;
+  --paper: #FAF9F4;
+  --white: #FFFFFF;
+  --ink: #282D28;
+}
+
+/** General */
 * {
-    font-family: "Lucida Console", "Courier New", monospace;
+    font-family: Arial, Helvetica, sans-serif;
 }
 
 body {
-    background-color: #1f512b;
-    color: #f1e2c5;
+    background-color: var(--paper);
+    color: var(--ink);
+}
+
+h1 {
+    color: var(--forest);
+}
+
+h2, h3 {
+    color: var(--leaf);
 }
 
 /** Skip to content link*/
@@ -24,98 +44,841 @@ body {
     height: auto;
 }
 
-/** Links */
-a {
-  color: #f1e2c5;
+/** Navbar */
+.nav {
+  background-color: var(--forest);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 1rem;
 }
 
-a:hover {
-  color: #e7cb8f;
+/* Navigation links container */
+.nav ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 0.5rem;
 }
 
-/** List items */
-li {
-  text-align: justify;
-}
-
-/** Site header */
-.intro {
+/* Individual navigation links */
+.nav ul li a {
+  display: block;
+  color: var(--paper);
+  padding: 14px 16px;
   text-decoration: none;
+}
+
+/* Hover effect */
+.nav ul li a:hover {
+  background-color: var(--leaf);
+}
+
+/* Site name */
+.site-name {
+  color: var(--paper);
   text-transform: uppercase;
+  text-decoration: none;
+  font-size: 2rem;
+  padding: 8px 16px;
+}
+
+.site-name:hover {
+  color: var(--spring);
+}
+
+/** Homepage layout */
+
+.home {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.home-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  padding: 2rem 1rem;
+}
+
+
+/* Section headings */
+
+.home-section h2 {
+  color: var(--forest);
+  font-size: 3rem;
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+
+/* Blog preview */
+
+.latest-post {
+  background-color: var(--pale-botanical);
+  border-radius: 1rem;
+  padding: 2.5rem;
+}
+
+.post-preview {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 750px;
+  text-align: center;
+  gap: 1rem;
+}
+
+.post-preview h3 {
+  font-size: 2.5rem;
+  color: var(--forest);
+}
+
+.post-preview h3 a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.post-excerpt {
+  color: var(--ink);
+  line-height: 1.8;
+}
+
+
+/* Buttons */
+
+.section-buttons {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.button {
+  background-color: var(--forest);
+  color: var(--white);
+  text-decoration: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.5rem;
+  font-size: 1.2rem;
+  transition: background-color 0.2s ease;
+}
+
+.button:hover,
+.button:focus-visible {
+  background-color: var(--leaf)
+}
+
+.button-secondary {
+  background-color: var(--white);
+  color: var(--forest);
+  border: 2px solid var(--forest)
+}
+
+.button-secondary:hover,
+.button-secondary:focus-visible {
+  background-color: var(--pale-botanical);
+  color: var(--forest);
+}
+
+
+/* Artwork preview */
+
+.artwork-preview {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  width: 100%;
+}
+
+.artwork-preview img {
+  display: block;
+  width: 100%;
+  max-width: 700px;
+  height: auto;
+  border-radius: 1rem;
+}
+
+.artwork-preview h3 {
+  font-size: 2.5rem;
+  color: var(--forest);
   text-align: center;
 }
 
-.intro__summary {
-  text-transform: lowercase;
+
+/* Carousel container */
+
+.carousel {
+  position: relative;
+  width: 100%;
+  max-width: 1000px;
+  overflow: hidden;
+  border-radius: 1rem;
 }
 
-/** Page header */
-.page-header {
-  text-align: center;
-  text-transform: uppercase;
+
+/* Sliding track */
+
+.carousel-track {
+  display: flex;
+  transition: transform 1.2s ease-in-out;
 }
 
-/** Homepage grid */
-.container {
-  display: grid;
-  grid-template-areas:
-    "featured-post featured-art";
-  grid-template-columns: 1fr 1fr;
-  gap: 3px;
-  background-color: #122e1d;
-  padding: 5px;
-  text-align: center;
+.carousel-slide {
+  flex: 0 0 100%;
+  width: 100%;
 }
-.container div {
-  background-color: #1f512b;
+
+.carousel-slide img {
+  display: block;
+  width: 100%;
+  height: 450px;
+  object-fit: cover;
+}
+
+
+/* Arrow and pause buttons */
+
+.carousel-button {
+  position: absolute;
+  background-color: var(--forest);
+  color: var(--white);
+  border: none;
+  border-radius: 50%;
+  width: 45px;
+  height: 45px;
+  cursor: pointer;
+  font-size: 1.2rem;
+}
+
+.carousel-button:hover {
+  background-color: var(--leaf);
+}
+
+.carousel-button:focus-visible {
+  outline: 3px solid var(--spring);
+  outline-offset: 3px;
+}
+
+.carousel-button.prev,
+.carousel-button.next {
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.carousel-button.prev {
+  left: 1rem;
+}
+
+.carousel-button.next {
+  right: 1rem;
+}
+
+
+/* Pause button */
+
+.carousel-button.pause {
+  bottom: 1rem;
+  left: 1rem;
+  width: auto;
+  height: auto;
+  border-radius: 0.5rem;
+  padding: 0.6rem 1rem;
+  font-size: 1rem;
+}
+
+
+/* Navigation dots */
+
+.carousel-dots {
+  display: flex;
+  justify-content: center;
+  gap: 0.75rem;
+  padding: 1rem;
+}
+
+.carousel-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  border: 1px solid var(--forest);
+  background-color: transparent;
+  cursor: pointer;
+}
+
+.carousel-dot.active {
+  background-color: var(--forest);
+}
+
+.carousel-dot:focus-visible {
+  outline: 3px solid var(--leaf);
+  outline-offset: 3px;
+}
+
+/* Artwork page */
+
+.artwork-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+
+/* Introduction */
+
+.artwork-intro {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  /* max-width: 800px; */
+  text-align: center;
+  gap: 1rem;
+}
+
+.artwork-intro h1 {
+  font-size: 4rem;
+  color: var(--forest);
+  margin: 0;
+}
+
+.artwork-intro p {
+  color: var(--ink);
+  line-height: 1.8;
+}
+
+
+/* Gallery */
+
+.artwork-gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2.5rem;
+  width: 100%;
   padding: 10px;
 }
-.container div.intro {
-  grid-area: intro;
-}
-.container div.featured-post {
-  grid-area: featured-post;
-}
-.container div.featured-art {
-  grid-area: featured-art;
+
+
+/* Artwork cards */
+
+.artwork-card {
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 300px;
+  max-width: 380px;
+  min-width: 0;
+  gap: 1rem;
 }
 
-/** Art page grid */
-.art-container {
-  display: grid;
-  grid-template-columns: auto auto auto;
-  gap: 5px;
-  background-color: #122e1d;
-  padding: 10px;
+
+/* Artwork images */
+
+.artwork-image-link {
+  display: block;
+  background-color: var(--white);
+  border: 1px solid var(--pale-botanical);
+  border-radius: 1rem;
+  padding: 0.75rem;
+  overflow: hidden;
+}
+
+.artwork-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 0.5rem;
+  transition: transform 0.4s ease;
+}
+
+.artwork-image-link:hover img {
+  transform: scale(1.03);
+}
+
+
+/* Captions */
+
+.artwork-caption {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 0.25rem;
+}
+
+.artwork-date {
+  color: var(--leaf);
+  margin: 0;
+}
+
+/* Gardening page */
+
+.garden-page {
+  display: flex;
+  flex-direction: column;
+  gap: 4rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+
+/* Introduction */
+
+.garden-intro {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 1.5rem;
+}
+
+.garden-intro h1 {
+  color:var(--forest);
+  font-size: 4rem;
+}
+
+.garden-intro p {
+  max-width: 700px;
+}
+
+.garden-intro img {
+  width: 100%;
+  max-height: 500px;
+  object-fit: cover;
+  border-radius: 1rem;
+}
+
+
+/* Sections */
+
+.garden-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+  padding-bottom: 10px;
+}
+
+.garden-section h2 {
+  color: var(--forest);
+  font-size: 3rem;
   text-align: center;
 }
 
-/** Gardening page grid */
-.post-container {
-  display: grid;
-  grid-template-areas:
-    "post-menu post-item";
-  grid-template-columns: 1fr 2fr;
-  gap: 3px;
-  background-color: #122e1d;
-  padding: 5px;
+
+/* Garden spaces */
+
+.garden-spaces, .garden-posts {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+  width: 100%;
+}
+
+.garden-card {
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 250px;
+  max-width: 350px;
+  gap: 1rem;
+  background-color: var(--white);
+  padding: 1.5rem;
+  border: 1px solid var(--pale-botanical);
+  border-radius: 1rem;
+}
+
+.garden-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 0.5rem;
+}
+
+.garden-card h3 {
+  color: var(--forest);
+  font-size: 2rem;
+}
+
+.garden-card a {
+  color: var(--leaf);
+}
+
+
+/* Projects */
+
+.garden-projects {
+  background-color: var(--pale-botanical);
+  border-radius: 1rem;
+  padding: 2.5rem;
+}
+
+
+/* Plant journal */
+
+.plant-journal {
+  border-top: 2px solid var(--teal);
+  border-bottom: 2px solid var(--teal);
+  padding: 2.5rem 1rem;
+}
+
+
+/* Blog entries */
+
+/* .garden-posts {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+  width: 100%;
+} */
+
+/* .garden-post-preview {
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 250px;
+  max-width: 350px;
+  gap: 1rem;
+  background-color: var(--white);
+  padding: 1.5rem;
+  border: 1px solid var(--pale-botanical);
+  border-radius: 1rem;
+} */
+
+.garden-post-preview h3 {
+  font-size: 2rem;
+}
+
+.garden-post-preview h3 a {
+  color: var(--forest);
+  text-decoration: none;
+}
+
+
+/* Journal Entries */
+
+.journal-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.journal-section h2 {
+  color: var(--forest);
+  font-size: 3rem;
   text-align: center;
 }
 
-.post-container div {
-  background-color: #1f512b;
-  padding: 10px;
+.journal-entries {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+  width: 100%;
 }
 
-.post-container div.post-menu {
-  grid-area: post-menu;
+.journal-card, .garden-post-preview{
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 250px;
+  max-width: 350px;
+  gap: 1rem;
+  background-color: var(--white);
+  padding: 1.5rem;
+  border: 1px solid var(--pale-botanical);
+  border-radius: 1rem;
 }
 
-.post-container div.post-item {
-  grid-area: post-item;
+.journal-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 0.5rem;
 }
 
-/** Images */
-img {
-  border-radius: 8px;
+.journal-card h3 {
+  color: var(--forest);
+  font-size: 2rem;
+}
+
+.journal-card a {
+  color: var(--leaf);
+}
+
+
+/* Projects */
+
+.project-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.project-section h2 {
+  color: var(--forest);
+  font-size: 3rem;
+  text-align: center;
+}
+
+.project-entries {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+  width: 100%;
+}
+
+.project-card {
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 250px;
+  max-width: 350px;
+  gap: 1rem;
+  background-color: var(--white);
+  padding: 1.5rem;
+  border: 1px solid var(--pale-botanical);
+  border-radius: 1rem;
+}
+
+.project-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 0.5rem;
+}
+
+.project-card h3 {
+  color: var(--forest);
+  font-size: 2rem;
+}
+
+.project-card a {
+  color: var(--leaf);
+}
+
+/** Posts */
+
+/** Individual Blog Posts **/
+
+.blog-post {
+  display: flex;
+  flex-direction: column;
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 0 1.5rem;
+  gap: 2rem;
+}
+
+/* Post Header */
+.post-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  background-color: var(--pale-botanical);
+  padding: 3rem 2rem;
+  border-radius: 1rem;
+  gap: 1rem;
+}
+
+.post-header h1 {
+  font-size: 3.5rem;
+  color: var(--forest);
+  margin: 0;
+  line-height: 1.2;
+}
+
+.post-date {
+  font-size: 1.25rem;
+  color: var(--leaf);
+  margin: 0;
+}
+
+/* Post Content */
+.post-content {
+  color: var(--ink);
+  font-size: 1.1rem;
+  line-height: 1.8;
+}
+
+/* Content Headings */
+.post-content h2 {
+  color: var(--forest);
+  font-size: 2.5rem;
+  margin-top: 2.5rem;
+}
+
+.post-content h3 {
+  color: var(--leaf);
+  font-size: 2rem;
+  margin-top: 2rem;
+}
+
+/* Images */
+.post-content img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 2rem auto;
+  border-radius: 0.75rem;
+}
+
+/* Links */
+.post-content a {
+  color: var(--leaf);
+}
+
+.post-content a:hover {
+  color: var(--forest);
+}
+
+/* Blockquotes */
+.post-content blockquote {
+  border-left: 4px solid var(--teal);
+  padding-left: 1.5rem;
+  margin: 2rem 0;
+  font-style: italic;
+}
+
+/* Lists */
+.post-content li {
+  margin-bottom: 0.5rem;
+}
+
+/** Reduced motion preference */
+
+@media (prefers-reduced-motion: reduce) {
+  .carousel-track {
+    transition: none;
+  }
+
+  .artwork-card img {
+    transition: none;
+  }
+
+  .artwork-image-link:hover img {
+    transform: none;
+  }
+}
+
+/** Mobile settings*/
+
+@media (max-width: 600px) {
+  .nav {
+    flex-wrap: wrap;
+  }
+
+  .nav ul li a {
+    padding: 12px;
+  }
+
+  .site-name {
+    font-size: 1.75rem;
+  }
+
+  .home {
+    padding: 1rem;
+    gap: 1.5rem;
+  }
+
+  .home-section h2 {
+    font-size: 2.5rem;
+  }
+
+  .latest-post {
+    padding: 1.5rem;
+  }
+
+  .section-buttons {
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+  }
+
+  .button {
+    text-align: center;
+  }
+
+  .carousel-slide img {
+    height: 280px;
+  }
+
+  .artwork-page {
+    padding: 1rem;
+    gap: 2rem;
+  }
+
+  .artwork-intro h1 {
+    font-size: 3rem;
+  }
+
+  .artwork-gallery {
+    gap: 2rem;
+  }
+
+  .artwork-card {
+    flex-basis: 100%;
+    max-width: 500px;
+  }
+
+  .garden-page {
+    padding: 1rem;
+    gap: 2.5rem;
+  }
+
+  .garden-intro h1 {
+    font-size: 3rem;
+  }
+
+  .garden-section h2 {
+    font-size: 2.5rem;
+  }
+
+  .garden-card {
+    flex-basis: 100%;
+  }
+
+  .journal-section h2 {
+    font-size: 2.5rem;
+  }
+
+  .journal-card {
+    flex-basis: 100%;
+  }
+
+  .blog-post {
+    padding: 0 1rem;
+    margin: 1rem auto;
+  }
+
+  .post-header {
+    padding: 2rem 1rem;
+  }
+
+  .post-header h1 {
+    font-size: 2.75rem;
+  }
+
+  .post-content {
+    font-size: 1rem;
+  }
+
+  .post-content h2 {
+    font-size: 2.25rem;
+  }
 }

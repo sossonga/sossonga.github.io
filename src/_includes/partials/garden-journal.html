@@ -1,0 +1,18 @@
+<h2>From the Garden Journal</h2>
+
+<div class="garden-posts">
+
+    {% for item in collections.gardeningPosts.slice(0, 3) %}
+
+    <article class="garden-post-preview">
+        <h3>
+            <a href="{{ item.url }}">{{ item.data.title }}</a>
+        </h3>
+        <p>{{ item.data.description }}</p>
+    </article>
+
+    {% endfor %}
+
+</div>
+<a class="button" href="/posts/">See All Journal Entries</a>
+

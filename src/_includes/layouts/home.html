@@ -1,8 +1,14 @@
 {% extends "layouts/base.html" %}
 
 {% block content %}
-<div class="container">
-	{% include "partials/features.html" %}
-</div>
+<section class="home-section carousel-selection">
+	{% include "partials/image-carousel.html" %}
+</section>
+<section class="home-section latest-post">
+	{% include "partials/featured-post.html" %}
+</section>
+<section class="home-section latest-artwork">
+	{% include "partials/featured-artwork.html" %}
+</section>
 
 {% endblock %}

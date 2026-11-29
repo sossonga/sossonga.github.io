@@ -5,28 +5,26 @@
 
 {% block content %}
 <article>
-	{% include "partials/page-header.html" %} 
-	
-	<div class="post-container">
-		<div class="post-menu">
-			<ol>
-				{% for item in collections.gardeningPosts %}
-				<li>
-					<a
-                    href="{{ item.url }}"
-                    aria-label="See {{ item.data.title }}"
-                    class="post-link"
-                    data-frame="quaternary"
-					data-post-url="{{ item.url }}">
-                    {{ item.data.title }}
-					</a>
-				</li>
-				{% endfor %}
-			</ol>
-		</div>
-		<div class="post-item" id="post-item">
-			<p>Select a post to read it.</p>
-		</div>
-	</div>
+  <header class="garden-intro">
+    <h1>{{ header }}</h1>
+    <p>{{ description }}</p>
+    <img src="{{ image }}" alt="{{ imageAltText }}">
+  </header>
+
+  <section class="garden-section">
+    {% include "partials/garden-spaces.html" %}
+  </section>
+
+  <section class="garden-section garden-projects">
+    {% include "partials/garden-projects.html" %}
+  </section>
+
+  <!-- <section class="garden-section plant-journal">
+    {% include "partials/plant-journal.html" %}
+  </section> -->
+
+  <section class="garden-section">
+    {% include "partials/garden-journal.html" %}
+  </section>
 </article>
 {% endblock %}
