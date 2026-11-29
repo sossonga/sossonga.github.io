@@ -1,4 +1,16 @@
 <a class="skip-to-content" href="#main-content">Skip to content</a>
+<div class="nav">
+	<ul class="nav__list">
+	{% for item in navigation.items %}
+	<li>
+		<a href="{{ item.url }}" {{ helpers.getLinkActiveState(item.url, page.url) | safe }}
+			>{{ item.text }}</a
+		>
+	</li>
+	{% endfor %}
+	</ul>
+</div>
+
 <div class="intro">
 	<a class="intro" href="{{ '/' | url }}">
 		<h1>{{ site.name }}</h1>
