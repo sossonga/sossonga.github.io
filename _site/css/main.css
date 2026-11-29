@@ -57,3 +57,163 @@ h1 {
 h2 {
     color: #477C61;
 }
+
+h3 {
+    h2 {
+    color: #477C61;
+}
+}
+
+/* Homepage layout */
+
+.home {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.home-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  padding: 2rem 1rem;
+}
+
+
+/* Section headings */
+
+.home-section h2 {
+  color: #315C46;
+  font-size: 3rem;
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+
+/* Blog preview */
+
+.latest-post {
+  background-color: #FFFFFF;
+  border-radius: 1rem;
+  padding: 2.5rem;
+}
+
+.post-preview {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 750px;
+  text-align: center;
+  gap: 1rem;
+}
+
+.post-preview h3 {
+  font-size: 2.5rem;
+  color: #315C46;
+}
+
+.post-preview h3 a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.post-excerpt {
+  color: #282D28;
+  line-height: 1.8;
+}
+
+
+/* Buttons */
+
+.section-buttons {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.button {
+  background-color: #315C46;
+  color: #FFFFFF;
+  text-decoration: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.5rem;
+  font-size: 1.2rem;
+  transition: background-color 0.2s ease;
+}
+
+.button:hover,
+.button:focus-visible {
+  background-color: #477C61;
+}
+
+.button-secondary {
+  background-color: #FFFFFF;
+  color: #315C46;
+  border: 2px solid #315C46;
+}
+
+.button-secondary:hover,
+.button-secondary:focus-visible {
+  background-color: #E4EDCF;
+  color: #315C46;
+}
+
+
+/* Artwork preview */
+
+.artwork-preview {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  width: 100%;
+}
+
+.artwork-preview img {
+  display: block;
+  width: 100%;
+  max-width: 700px;
+  height: auto;
+  border-radius: 1rem;
+}
+
+.artwork-preview h3 {
+  font-size: 2.5rem;
+  color: #315C46;
+  text-align: center;
+}
+
+
+/* Responsive */
+
+@media (max-width: 600px) {
+  .home {
+    padding: 1rem;
+    gap: 1.5rem;
+  }
+
+  .home-section h2 {
+    font-size: 2.5rem;
+  }
+
+  .latest-post {
+    padding: 1.5rem;
+  }
+
+  .section-buttons {
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+  }
+
+  .button {
+    text-align: center;
+  }
+}
