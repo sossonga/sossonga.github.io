@@ -2,8 +2,12 @@
 
 {% block content %}
   <article class="blog-post">
-    <h1>{{ title }}</h1>
-    <p class="post-date">{{ page.date.toLocaleString(undefined, { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' }) }}</p>
-    {{ content | safe }}
+    <header class="post-header">
+      <h1>{{ title }}</h1>
+      <p class="post-date">{{ page.date.toLocaleString(undefined, { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' }) }}</p>
+    </header>
+    <div class="post-content">
+      {{ content | safe }}
+    </div>
   </article>
 {% endblock %}
