@@ -1,5 +1,6 @@
 ---
 title: 'Woodland Hammock Hangout #1'
+description: 'This is the first post in a series about converting a shady back corner of the yard into a woodland.'
 ---
 This is the first post in a series about converting a shady back corner of the yard into a woodland.
 

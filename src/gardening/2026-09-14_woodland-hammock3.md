@@ -1,5 +1,6 @@
 ---
 title: 'Woodland Hammock Hangout #3'
+description: 'This is the third post in a series about converting a shady back corner of the yard into a woodland, focused on researching plants for the space.'
 ---
 This is the third post in a series about converting a shady back corner of the yard into a woodland. We're focused entirely on the process of researching plants for the space.
 
