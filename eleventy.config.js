@@ -26,6 +26,11 @@ export default function (eleventyConfig) {
 		return [...collection.getFilteredByGlob('./src/gardening/*.md')].reverse();
 	});
 
+	// Returns a collection of garden spaces
+	eleventyConfig.addCollection('gardenSpaces', (collection) => {
+		return [...collection.getFilteredByGlob('./src/gardening/spaces/*.md')];
+	});
+
 	// Plugins
 	eleventyConfig.addPlugin(rssPlugin);
 }
