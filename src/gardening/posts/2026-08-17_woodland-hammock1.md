@@ -1,6 +1,8 @@
 ---
 title: 'Woodland Hammock Hangout #1'
 description: 'This is the first post in a series about converting a shady back corner of the yard into a woodland.'
+image: '/images/posts/placeholder-image.jpg'
+imageAltText: 'The corner of the backyard that will become the hammock spot'
 ---
 This is the first post in a series about converting a shady back corner of the yard into a woodland.
 
@@ -24,6 +26,4 @@ Here is what we need to do to reach our dreams:
 6. Put the plants in the spot  
 
 ## Coming Up
-In the next post, we'll cover how steps 1-3 went.  
-
-[August 17, 2026]
+In the next post, we'll cover how steps 1-3 went.

@@ -1,6 +1,8 @@
 ---
 title: 'Woodland Hammock Hangout #2'
 description: 'This is the second post in a series about converting a shady back corner of the yard into a woodland.'
+image: '/images/posts/placeholder-image.jpg'
+imageAltText: 'The spot is fully mulched'
 ---
 This is the second post in a series about converting a shady back corner of the yard into a woodland.
 
@@ -36,5 +38,3 @@ This is how the rest of the week went. I would pull up plants for an hour or two
 
 ## Coming Up
 Next up we'll cover **step 4**, the hardest one in the to-do list: researching plants for the space!
-
-[August 24, 2026]
