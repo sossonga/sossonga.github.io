@@ -1,6 +1,8 @@
 <h2>From the Garden Journal</h2>
 
-{% for item in collections.gardeningPosts.slice(0, 3) %}
+<div class="garden-posts">
+
+    {% for item in collections.gardeningPosts.slice(0, 3) %}
 
     <article class="garden-post-preview">
         <h3>
@@ -9,6 +11,8 @@
         <p>{{ item.data.description }}</p>
     </article>
 
-{% endfor %}
+    {% endfor %}
 
+</div>
 <a class="button" href="/posts/">See All Journal Entries</a>
+
