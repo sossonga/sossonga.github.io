@@ -1,11 +1,31 @@
-/** All elements */
+/** Variables */
+:root {
+  --forest: #315C46;
+  --leaf: #477C61;
+  --teal: #75BFA9;
+  --spring: #A9D98B;
+  --pale-botanical: #E4EDCF;
+  --paper: #FAF9F4;
+  --white: #FFFFFF;
+  --ink: #282D28;
+}
+
+/** General */
 * {
     font-family: Arial, Helvetica, sans-serif;
 }
 
 body {
-    background-color: #FAF9F4;
-    color: #282D28;
+    background-color: var(--paper);
+    color: var(--ink);
+}
+
+h1 {
+    color: var(--forest);
+}
+
+h2, h3 {
+    color: var(--leaf);
 }
 
 /** Skip to content link*/
@@ -24,9 +44,9 @@ body {
     height: auto;
 }
 
-/** Navbar **/
+/** Navbar */
 .nav {
-  background-color: #315C46;
+  background-color: var(--forest);
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -45,19 +65,19 @@ body {
 /* Individual navigation links */
 .nav ul li a {
   display: block;
-  color: #FAF9F4;
+  color: var(--paper);
   padding: 14px 16px;
   text-decoration: none;
 }
 
 /* Hover effect */
 .nav ul li a:hover {
-  background-color: #477C61;
+  background-color: var(--leaf);
 }
 
 /* Site name */
 .site-name {
-  color: #FAF9F4;
+  color: var(--paper);
   text-transform: uppercase;
   text-decoration: none;
   font-size: 2rem;
@@ -65,43 +85,10 @@ body {
 }
 
 .site-name:hover {
-  color: #A9D98B;
+  color: var(--spring);
 }
 
-@media (max-width: 600px) {
-  .nav {
-    flex-wrap: wrap;
-  }
-
-  .nav ul li a {
-    padding: 12px;
-  }
-
-  .site-name {
-    font-size: 1.75rem;
-  }
-}
-
-h1 h2 h3 h4 h5 h6 {
-    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
-    font-style: italic;
-}
-
-h1 {
-    color: #315C46;
-}
-
-h2 {
-    color: #477C61;
-}
-
-h3 {
-    h2 {
-    color: #477C61;
-}
-}
-
-/* Homepage layout */
+/** Homepage layout */
 
 .home {
   display: flex;
@@ -124,7 +111,7 @@ h3 {
 /* Section headings */
 
 .home-section h2 {
-  color: #315C46;
+  color: var(--forest);
   font-size: 3rem;
   text-align: center;
   margin-bottom: 1.5rem;
@@ -134,7 +121,7 @@ h3 {
 /* Blog preview */
 
 .latest-post {
-  background-color: #FFFFFF;
+  background-color: var(--white);
   border-radius: 1rem;
   padding: 2.5rem;
 }
@@ -150,7 +137,7 @@ h3 {
 
 .post-preview h3 {
   font-size: 2.5rem;
-  color: #315C46;
+  color: var(--forest);
 }
 
 .post-preview h3 a {
@@ -159,7 +146,7 @@ h3 {
 }
 
 .post-excerpt {
-  color: #282D28;
+  color: var(--ink);
   line-height: 1.8;
 }
 
@@ -176,8 +163,8 @@ h3 {
 }
 
 .button {
-  background-color: #315C46;
-  color: #FFFFFF;
+  background-color: var(--forest);
+  color: var(--white);
   text-decoration: none;
   padding: 0.75rem 1.5rem;
   border-radius: 0.5rem;
@@ -187,19 +174,19 @@ h3 {
 
 .button:hover,
 .button:focus-visible {
-  background-color: #477C61;
+  background-color: var(--leaf)
 }
 
 .button-secondary {
-  background-color: #FFFFFF;
-  color: #315C46;
-  border: 2px solid #315C46;
+  background-color: var(--white);
+  color: var(--forest);
+  border: 2px solid var(--forest)
 }
 
 .button-secondary:hover,
 .button-secondary:focus-visible {
-  background-color: #E4EDCF;
-  color: #315C46;
+  background-color: var(--pale-botanical);
+  color: var(--forest);
 }
 
 
@@ -223,36 +210,8 @@ h3 {
 
 .artwork-preview h3 {
   font-size: 2.5rem;
-  color: #315C46;
+  color: var(--forest);
   text-align: center;
-}
-
-
-/* Responsive */
-
-@media (max-width: 600px) {
-  .home {
-    padding: 1rem;
-    gap: 1.5rem;
-  }
-
-  .home-section h2 {
-    font-size: 2.5rem;
-  }
-
-  .latest-post {
-    padding: 1.5rem;
-  }
-
-  .section-buttons {
-    flex-direction: column;
-    align-items: stretch;
-    width: 100%;
-  }
-
-  .button {
-    text-align: center;
-  }
 }
 
 
@@ -291,8 +250,8 @@ h3 {
 
 .carousel-button {
   position: absolute;
-  background-color: #315C46;
-  color: #FFFFFF;
+  background-color: var(--forest);
+  color: var(--white);
   border: none;
   border-radius: 50%;
   width: 45px;
@@ -302,11 +261,11 @@ h3 {
 }
 
 .carousel-button:hover {
-  background-color: #477C61;
+  background-color: var(--leaf);
 }
 
 .carousel-button:focus-visible {
-  outline: 3px solid #A9D98B;
+  outline: 3px solid var(--spring);
   outline-offset: 3px;
 }
 
@@ -351,36 +310,18 @@ h3 {
   width: 12px;
   height: 12px;
   border-radius: 50%;
-  border: 1px solid #315C46;
+  border: 1px solid var(--forest);
   background-color: transparent;
   cursor: pointer;
 }
 
 .carousel-dot.active {
-  background-color: #315C46;
+  background-color: var(--forest);
 }
 
 .carousel-dot:focus-visible {
-  outline: 3px solid #477C61;
+  outline: 3px solid var(--leaf);
   outline-offset: 3px;
-}
-
-
-/* Responsive */
-
-@media (max-width: 600px) {
-  .carousel-slide img {
-    height: 280px;
-  }
-}
-
-
-/* Respect reduced motion preferences */
-
-@media (prefers-reduced-motion: reduce) {
-  .carousel-track {
-    transition: none;
-  }
 }
 
 /* Artwork page */
@@ -409,12 +350,12 @@ h3 {
 
 .artwork-intro h1 {
   font-size: 4rem;
-  color: #315C46;
+  color: var(--forest);
   margin: 0;
 }
 
 .artwork-intro p {
-  color: #282D28;
+  color: var(--ink);
   line-height: 1.8;
 }
 
@@ -446,8 +387,8 @@ h3 {
 
 .artwork-image-link {
   display: block;
-  background-color: #FFFFFF;
-  border: 1px solid #E4EDCF;
+  background-color: var(--white);
+  border: 1px solid var(--pale-botanical);
   border-radius: 1rem;
   padding: 0.75rem;
   overflow: hidden;
@@ -478,7 +419,7 @@ h3 {
 
 .artwork-caption h2 {
   font-size: 2rem;
-  color: #315C46;
+  color: var(--forest);
   margin: 0;
 }
 
@@ -493,46 +434,9 @@ h3 {
 
 .artwork-medium,
 .artwork-date {
-  color: #477C61;
+  color: var(--leaf);
   margin: 0;
 }
-
-
-/* Mobile */
-
-@media (max-width: 600px) {
-  .artwork-page {
-    padding: 1rem;
-    gap: 2rem;
-  }
-
-  .artwork-intro h1 {
-    font-size: 3rem;
-  }
-
-  .artwork-gallery {
-    gap: 2rem;
-  }
-
-  .artwork-card {
-    flex-basis: 100%;
-    max-width: 500px;
-  }
-}
-
-
-/* Reduced motion */
-
-@media (prefers-reduced-motion: reduce) {
-  .artwork-card img {
-    transition: none;
-  }
-
-  .artwork-image-link:hover img {
-    transform: none;
-  }
-}
-
 
 /* Gardening page */
 
@@ -557,7 +461,7 @@ h3 {
 }
 
 .garden-intro h1 {
-  color:#315C46;
+  color:var(--forest);
   font-size: 4rem;
 }
 
@@ -583,7 +487,7 @@ h3 {
 }
 
 .garden-section h2 {
-  color: #315C46;
+  color: var(--forest);
   font-size: 3rem;
   text-align: center;
 }
@@ -605,9 +509,9 @@ h3 {
   flex: 1 1 250px;
   max-width: 350px;
   gap: 1rem;
-  background-color: #FFFFFF;
+  background-color: var(--white);
   padding: 1.5rem;
-  border: 1px solid #E4EDCF;
+  border: 1px solid var(--pale-botanical);
   border-radius: 1rem;
 }
 
@@ -619,19 +523,19 @@ h3 {
 }
 
 .garden-card h3 {
-  color: #315C46;
+  color: var(--forest);
   font-size: 2rem;
 }
 
 .garden-card a {
-  color: #477C61;
+  color: var(--leaf);
 }
 
 
 /* Projects */
 
 .garden-projects {
-  background-color: #E4EDCF;
+  background-color: var(--pale-botanical);
   border-radius: 1rem;
   padding: 2.5rem;
 }
@@ -640,8 +544,8 @@ h3 {
 /* Plant journal */
 
 .plant-journal {
-  border-top: 2px solid #75BFA9;
-  border-bottom: 2px solid #75BFA9;
+  border-top: 2px solid var(--teal);
+  border-bottom: 2px solid var(--teal);
   padding: 2.5rem 1rem;
 }
 
@@ -653,8 +557,8 @@ h3 {
 }
 
 .garden-post-preview {
-  background-color: #FFFFFF;
-  border: 1px solid #E4EDCF;
+  background-color: var(--white);
+  border: 1px solid var(--pale-botanical);
   border-radius: 1rem;
   padding: 1.5rem;
 }
@@ -664,30 +568,8 @@ h3 {
 }
 
 .garden-post-preview h3 a {
-  color: #315C46;
+  color: var(--forest);
   text-decoration: none;
-}
-
-
-/* Mobile */
-
-@media (max-width: 600px) {
-  .garden-page {
-    padding: 1rem;
-    gap: 2.5rem;
-  }
-
-  .garden-intro h1 {
-    font-size: 3rem;
-  }
-
-  .garden-section h2 {
-    font-size: 2.5rem;
-  }
-
-  .garden-card {
-    flex-basis: 100%;
-  }
 }
 
 
@@ -701,7 +583,7 @@ h3 {
 }
 
 .journal-section h2 {
-  color: #315C46;
+  color: var(--forest);
   font-size: 3rem;
   text-align: center;
 }
@@ -720,9 +602,9 @@ h3 {
   flex: 1 1 250px;
   max-width: 350px;
   gap: 1rem;
-  background-color: #FFFFFF;
+  background-color: var(--white);
   padding: 1.5rem;
-  border: 1px solid #E4EDCF;
+  border: 1px solid var(--pale-botanical);
   border-radius: 1rem;
 }
 
@@ -734,17 +616,108 @@ h3 {
 }
 
 .journal-card h3 {
-  color: #315C46;
+  color: var(--forest);
   font-size: 2rem;
 }
 
 .journal-card a {
-  color: #477C61;
+  color: var(--leaf);
 }
 
-/* Mobile */
+
+/** Reduced motion preference */
+
+@media (prefers-reduced-motion: reduce) {
+  .carousel-track {
+    transition: none;
+  }
+
+  .artwork-card img {
+    transition: none;
+  }
+
+  .artwork-image-link:hover img {
+    transform: none;
+  }
+}
+
+/** Mobile settings*/
 
 @media (max-width: 600px) {
+  .nav {
+    flex-wrap: wrap;
+  }
+
+  .nav ul li a {
+    padding: 12px;
+  }
+
+  .site-name {
+    font-size: 1.75rem;
+  }
+
+  .home {
+    padding: 1rem;
+    gap: 1.5rem;
+  }
+
+  .home-section h2 {
+    font-size: 2.5rem;
+  }
+
+  .latest-post {
+    padding: 1.5rem;
+  }
+
+  .section-buttons {
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+  }
+
+  .button {
+    text-align: center;
+  }
+
+  .carousel-slide img {
+    height: 280px;
+  }
+
+  .artwork-page {
+    padding: 1rem;
+    gap: 2rem;
+  }
+
+  .artwork-intro h1 {
+    font-size: 3rem;
+  }
+
+  .artwork-gallery {
+    gap: 2rem;
+  }
+
+  .artwork-card {
+    flex-basis: 100%;
+    max-width: 500px;
+  }
+
+  .garden-page {
+    padding: 1rem;
+    gap: 2.5rem;
+  }
+
+  .garden-intro h1 {
+    font-size: 3rem;
+  }
+
+  .garden-section h2 {
+    font-size: 2.5rem;
+  }
+
+  .garden-card {
+    flex-basis: 100%;
+  }
+
   .journal-section h2 {
     font-size: 2.5rem;
   }
