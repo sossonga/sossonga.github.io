@@ -24,16 +24,25 @@ body {
     height: auto;
 }
 
-/** Navbar */
+/** Navbar **/
+.nav {
+  background-color: #315C46;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 1rem;
+}
+
+/* Navigation links container */
 .nav ul {
   list-style-type: none;
   margin: 0;
   padding: 0;
-  background-color: #315C46;
   display: flex;
-  justify-content: center;
+  gap: 0.5rem;
 }
 
+/* Individual navigation links */
 .nav ul li a {
   display: block;
   color: #FAF9F4;
@@ -41,8 +50,36 @@ body {
   text-decoration: none;
 }
 
+/* Hover effect */
 .nav ul li a:hover {
   background-color: #477C61;
+}
+
+/* Site name */
+.site-name {
+  color: #FAF9F4;
+  text-transform: uppercase;
+  text-decoration: none;
+  font-size: 2rem;
+  padding: 8px 16px;
+}
+
+.site-name:hover {
+  color: #A9D98B;
+}
+
+@media (max-width: 600px) {
+  .nav {
+    flex-wrap: wrap;
+  }
+
+  .nav ul li a {
+    padding: 12px;
+  }
+
+  .site-name {
+    font-size: 1.75rem;
+  }
 }
 
 h1 h2 h3 h4 h5 h6 {
