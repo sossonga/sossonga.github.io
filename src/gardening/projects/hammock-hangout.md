@@ -1,6 +1,6 @@
 ---
 title: 'Hammock Hangout Build'
 description: 'Converting a corner of the back lawn to a woodland-inspired relaxation spot.'
-image: '/images/garden/projects/placeholder-image.jpg'
-imageAltText: 'Hammocks hanging from trees'
+image: '/images/posts/hammock-hangout/IMG_6362.jpg'
+imageAltText: 'Hammock hanging from a tree'
 ---
