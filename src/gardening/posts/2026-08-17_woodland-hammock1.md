@@ -1,7 +1,7 @@
 ---
 title: 'Woodland Hammock Hangout #1'
 description: 'This is the first post in a series about converting a shady back corner of the yard into a woodland.'
-image: '/images/posts/placeholder-image.jpg'
+image: '/images/posts/hammock-hangout/IMG_6346.jpg'
 imageAltText: 'The corner of the backyard that will become the hammock spot'
 ---
 This is the first post in a series about converting a shady back corner of the yard into a woodland.
