@@ -1,0 +1,21 @@
+---
+title: 'Removing English Ivy'
+description: 'A battle between trees and English Ivy, with a human stuck in the middle.'
+image: '/images/garden/projects/IMG_6423.jpg'
+imageAltText: 'English Ivy trailing up tree trunks'
+---
+The backyard is fully fenced-in, but the fence actually stops about 20 feet away from the back property line. The area beyond the fence has been left natural; there's lots of trees, rhododendrons, Pokeweed (*Phytolacca america*), and English Ivy (*Hedera helix*).
+<br><br>
+English Ivy is a beautiful evergreen perennial woody vine with sticky rootlets. As it grows, it glues itself to whatever it is growing on. It's considered invasive in the United States; it grows rapidly, smothers the ground which prevents other plants from germinating, and can strangle or weaken trees it climbs up. The last two points are why we have a project on our hands. In the woods beyond the fence, English Ivy is climbing up a handful of trees and has covered a decent amount of ground.
+<br><br>
+I am not someone who labels invasive or non-native plants as bad. They can have a role in a garden or a broader ecosystem if they are managed. Instead, I see invasive plants as a symptom. If a plant has been able to take over an entire area, the ecosystem was already unbalanced, and the plant was just able to take advantage of that. Like a cold in humans. A healthy ecosystem can better defend against threats, just like a healthy immune system can better defend against viruses.
+<br><br>
+With all this being said, the English Ivy in this yard is in the early stages of becoming a problem. I've noticed at least 5 trees covered in English Ivy, and it's climbed to about 10 feet tall for most of them. As the vine matures over time and becomes woody and thick, it can strangle young trees. On one of these trees, part of the vine was actually growing around the circumference of the tree instead of up it, so for that particular tree the vine was going to girdle it. If eventually the English Ivy was able to grow tall enough to shade the canopy, then it would block off the tree's food supply as well, and that would be the end of those trees. So to give these trees their best shot, I'm starting this project to remove the English Ivy from the trees and the rest of the area.
+<br><br>
+I've already started the process by girdling the vines that are climbing up the trees. I learned what to do from [this For The Love Of Trees article](https://www.fortheloveoftrees.com/arborist-advice-remove-english-ivy-from-your-trees/). Girdling the vines involves cutting them with pruners a few inches above the ground and then again at chest height. Then you remove the vines between the two lines. Now cut off from it's roots in the ground, the ivy that you can't reach will slowly die and will eventually fall off after a few years. And to be safe, you should remove all the ivy in a 6 foot radius so it doesn't have an opportunity to climb up again. This sounds brutal for the ivy and it is, but it's in the name of saving the trees.
+<br><br>
+Another fun fact about English Ivy is that it can cause contact dermatitis like *Poison* Ivy (*Toxicodendron radicans*). I wore gloves and long sleeves because that is what the article said and what I'd be doing anyway, and thankfully I did not have any side effects from handling the ivy. But the project is young, who knows what will happen! For starters, I have a huge pile of English Ivy on the ground that I need to clean up, plus I have all the vines growing on the ground that I still need to rip out.
+<br><br>
+All this demolition means we'll need to do some renovation after. *Something* is going to need to take it's place. An open niche doesn't remain that way for long. The conditions of the area will need to be studied. This will help answer how English Ivy was able to thrive in the first place, and will help decide what plants should be introduced to hopefully outcompete whatever survives my rampage. I can get some clues by researching what conditions English Ivy, Pokeweed, and Rhododendrons like, since those are the prevalent plants, but I'll also need to spend some time physically observing the area. It's Winter right now so the main focus will be on removal, then in Spring the observation period begins.
+<br><br>
+Stay tuned!
